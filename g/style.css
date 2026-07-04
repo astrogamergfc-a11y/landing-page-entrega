@@ -1,0 +1,17 @@
+#name{
+    display: flex;
+    justify-content: center;
+}
+.hero{
+    display: flexbox;
+}
+#desc{
+    display: flex;
+    justify-content: center;
+}
+.contenedor {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 400px; 
+}
